@@ -1,0 +1,35 @@
+{
+  "url": "https://clinicaltrials.gov/api/v2/studies/NCT00411385",
+  "identificationModule": {
+    "nctId": "NCT00411385",
+    "orgStudyIdInfo": {
+      "id": "HGS1008-C1067"
+    },
+    "secondaryIdInfos": [
+      {
+        "id": "ACHIEVE-2/3"
+      }
+    ],
+    "organization": {
+      "fullName": "Human Genome Sciences Inc.",
+      "class": "INDUSTRY"
+    },
+    "briefTitle": "Efficacy of Albumin Interferon Alfa-2b With Ribavirin Compared to Peg-IFN Alfa-2a With Ribavirin in IFN Naive Patients Geno2/3",
+    "officialTitle": "Phase3 Study to Evaluate the Efficacy and Safety of AlbuminInterferon in Combination With Ribavirin Compared With Peginterferon in Combination With Ribavirin in Interferon Alfa Naive Subjects With CHC Genotype 2/3."
+  },
+  "lastUpdatePostDateStruct": {
+    "date": "2013-08-08",
+    "type": "ESTIMATED"
+  },
+  "enrollmentInfo": {
+    "count": 933,
+    "type": "ACTUAL"
+  },
+  "primaryOutcomes": [
+    {
+      "measure": "Sustained virologic response (SVR)",
+      "timeFrame": "Week 48"
+    }
+  ],
+  "hasResults": false
+}
