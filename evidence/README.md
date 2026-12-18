@@ -30,6 +30,10 @@ The U.S. Attorney’s Office for the Southern District of New York published the
 | [Skowron sentencing](doj/skowron-sentencing.pdf) | [DOJ, November 18, 2011](https://www.justice.gov/archive/usao/nys/pressreleases/November11/skowronjosephsentencingpr.pdf) |
 | [Benhamou sentencing](doj/benhamou-sentencing.pdf) | [DOJ, December 21, 2011](https://www.justice.gov/archive/usao/nys/pressreleases/December11/benhamouyvessentencingpr.pdf) |
 
+### Restitution appeal
+
+The 2011 sentencing release left further restitution claims open. On July 16, 2013, the Second Circuit affirmed the portion of Skowron’s amended judgment awarding Morgan Stanley $10,247,853.49, covering part of his compensation and legal expenses. See [United States v. Skowron, 12-1284-cr, pp. 2–3](courts/skowron-restitution-appeal.pdf) or the [court order hosted by CCH](https://business.cch.com/srd/USvSkowron.pdf).
+
 ## Research records
 
 The JSON files preserve the registry fields used to check participant numbers and endpoint timing. Both records showed no posted results. The [article list](../albuferon-papers.csv) and [notice list](../us-notices.csv) link to publications and notices maintained by third parties.
